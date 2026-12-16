@@ -1,0 +1,8 @@
+#Virtual environments
+venv/
+
+#Playwright & test artefacts
+assets/
+videos/
+screenshots/
+report.html
